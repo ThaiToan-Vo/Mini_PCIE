@@ -1,0 +1,14 @@
+# Altium cache / temp
+*.log
+*.bak
+*.tmp
+*.old
+
+# Preview & history
+_PreViews/
+__Previews/
+History/
+
+# Output folders
+Project Outputs for*/
+Project Logs for*/
